@@ -1,0 +1,4 @@
+{"_id":"q1","text":"transformer self attention","query_type":"lexical_exact"}
+{"_id":"q2","text":"semantic vector search for research papers","query_type":"semantic_paraphrase"}
+{"_id":"q3","text":"combine keyword and dense retrieval"}
+{"_id":"q4","text":"follow references and citing papers","query_type":"citation_trace"}

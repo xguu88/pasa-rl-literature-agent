@@ -1,0 +1,27 @@
+# 环境预算、动作成本与奖励权重配置模板
+environment:
+  max_steps: 6
+  max_searches: 3
+  max_reads: 3
+  search_top_k: 20
+  stop_success_k: 10
+action_costs:
+  RewriteQuery: -0.02
+  KeywordSearch: -0.05
+  SemanticSearch: -0.08
+  HybridSearch: -0.10
+  Rerank: -0.06
+  ExpandCitation: -0.05
+  ReadPaper: -0.03
+  Stop: 0.0
+reward:
+  delta_recall_weight: 2.0
+  delta_mrr_weight: 1.0
+  new_relevant_reward: 0.25
+  first_hit_bonus: 0.5
+  success_stop_bonus: 1.0
+  step_cost: -0.01
+  duplicate_query_penalty: -0.10
+  duplicate_read_penalty: -0.10
+  invalid_action_penalty: -0.50
+  budget_penalty: -1.0

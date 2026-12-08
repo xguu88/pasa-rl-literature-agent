@@ -1,0 +1,38 @@
+stage: ppo
+seed: 42
+model:
+  base_model_path: models/Qwen3-1.7B
+  sft_adapter_path: checkpoints/qwen3-1.7b/sft_formal/best_adapter
+  use_reference_policy: true
+data:
+  train_tasks: data/benchmarks/scifact/processed/rl_train_tasks.jsonl
+environment_config: configs/environment.yaml
+retrieval_config: configs/retrieval.yaml
+training:
+  output_dir: checkpoints/qwen3-1.7b/ppo
+  learning_rate: 0.00001
+  max_steps: 6
+  rollout_tasks_per_batch: 4
+  ppo_epochs: 4
+  minibatch_size: 4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  value_clip_range: 0.2
+  policy_coef: 1.0
+  value_coef: 0.5
+  entropy_coef: 0.01
+  use_reference_policy: true
+  kl_coef: 0.02
+  max_grad_norm: 1.0
+  log_ratio_clamp: 20.0
+  normalize_advantages: true
+  terminate_on_invalid_action: false
+  action_logprob_reduction: sum
+  seed: 42
+generation:
+  max_new_tokens: 128
+  do_sample: true
+  temperature: 1.0
+  top_p: 1.0
+  top_k: 0

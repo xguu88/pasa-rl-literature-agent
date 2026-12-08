@@ -1,0 +1,41 @@
+# 独立 Retrieval 层配置模板
+corpus:
+  metadata_path: data/papers/papers.jsonl
+  citation_graph_path: data/corpus/citation_graph.jsonl
+bm25:
+  enabled: true
+  fields:
+    title: 2.0
+    abstract: 1.0
+    keywords: 1.5
+  top_k: 20
+  k1: 1.5
+  b: 0.75
+  weight_scale: 2
+dense:
+  enabled: true
+  model_name_or_path: "models/bge-small-en-v1.5"
+  batch_size: 32
+  normalize_embeddings: true
+  device: cpu
+  index_dir: data/indexes/dense
+rrf:
+  enabled: true
+  k: 60
+  bm25_top_n: 50
+  dense_top_n: 50
+  # 允许为重排器提供 Top-50 候选；普通评估仍由调用方截断为 Top-20。
+  final_top_k: 50
+reranker:
+  # SciFact test 已冻结；当前 MS MARCO MiniLM 未超过 Hybrid，默认不启用。
+  enabled: false
+  model_name_or_path: "models/ms-marco-MiniLM-L6-v2"
+  candidate_top_n: 50
+  final_top_k: 20
+  batch_size: 16
+  device: cpu
+  allow_remote: false
+citation_graph:
+  max_neighbors: 50
+  allow_incoming: true
+  allow_outgoing: true

@@ -1,0 +1,20 @@
+# Qwen3 基础模型与参数高效微调配置模板
+model:
+  name_or_path: Qwen/Qwen3-1.7B
+  trust_remote_code: true
+  torch_dtype: bfloat16
+  attn_implementation: sdpa
+  max_sequence_length: 4096
+  gradient_checkpointing: true
+
+lora:
+  enabled: true
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+

@@ -1,0 +1,1 @@
+{"sample_id":"fixture-1","task_id":"fixture-task","messages":[{"role":"system","content":"只输出 JSON"},{"role":"user","content":"visible state"},{"role":"assistant","content":"{\"action\":\"Stop\",\"candidate_ids\":[]}"}],"metadata":{"debug_only":true}}

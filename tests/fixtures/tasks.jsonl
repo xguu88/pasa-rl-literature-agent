@@ -1,0 +1,6 @@
+{"task_id":"transformer","question":"papers introducing transformer self attention architecture","relevant_paper_ids":["p-transformer","p-attention"]}
+{"task_id":"bert","question":"bidirectional transformer masked language model BERT","relevant_paper_ids":["p-bert"]}
+{"task_id":"rag","question":"retrieval augmented generation using external documents","relevant_paper_ids":["p-rag","p-graph-rag"]}
+{"task_id":"bm25","question":"BM25 lexical keyword document ranking","relevant_paper_ids":["p-bm25"]}
+{"task_id":"reinforcement-learning","question":"reinforcement learning policy reward optimization","relevant_paper_ids":["p-rl","p-ppo"]}
+{"task_id":"citation","question":"citation graph retrieval for scientific literature","relevant_paper_ids":["p-citation"]}

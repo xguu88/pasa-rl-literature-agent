@@ -1,0 +1,28 @@
+﻿# 涓庤缁冧唬鐮佽В鑰︾殑 Agent 鎺ㄧ悊閰嶇疆妯℃澘
+models:
+  base:
+    enabled: true
+    base_model_path: models/Qwen3-1.7B
+  sft:
+    enabled: true
+    base_model_path: models/Qwen3-1.7B
+    adapter_path: checkpoints/qwen3-1.7b/sft_formal/best_adapter
+  ppo:
+    enabled: true
+    base_model_path: models/Qwen3-1.7B
+    adapter_path: checkpoints/qwen3-1.7b/ppo_v2a/best_adapter
+retrieval_config: configs/retrieval.yaml
+environment_config: configs/environment.yaml
+generation:
+  max_new_tokens: 128
+  temperature: 0.2
+  top_p: 0.9
+  do_sample: false
+agent:
+  max_steps: 20
+  action_format: json
+  validate_actions: true
+output:
+  directory: results/inference
+  save_trajectory: true
+

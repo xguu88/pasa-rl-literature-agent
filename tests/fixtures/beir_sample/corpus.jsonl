@@ -1,0 +1,6 @@
+{"_id":"d1","title":"Transformer Attention","text":"A neural architecture based on self attention for sequence modeling.","metadata":{"year":2017}}
+{"_id":"d2","title":"Neural Sequence Attention","text":"Attention aligns sequence representations in neural translation.","metadata":{"year":2015}}
+{"_id":"d3","title":"Dense Scientific Retrieval","text":"Dual encoders map academic queries and documents into dense vectors.","metadata":{"year":2021}}
+{"_id":"d4","title":"BM25 Lexical Search","text":"Term frequency and document length support keyword retrieval.","metadata":{"year":1994}}
+{"_id":"d5","title":"Hybrid Retrieval Fusion","text":"Reciprocal rank fusion combines lexical and dense rankings.","metadata":{"year":2023}}
+{"_id":"d6","title":"","text":"Citation graph traversal expands references and citing papers.","metadata":{"year":2022}}
